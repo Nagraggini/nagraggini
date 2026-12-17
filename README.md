@@ -60,7 +60,7 @@ These are only a selection of my projects. You can find the rest of my work in m
 Java • Spring Boot • Hibernate/JPA • REST API
 
 **Database**
-PostgreSQL • H2 • SQL
+PostgreSQL • MongoDB • H2 • SQL
 
 **Testing**
 JUnit 5 • Mockito • Selenium WebDriver • Rest Assured • Playwright
